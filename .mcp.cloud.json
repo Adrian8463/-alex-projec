@@ -1,0 +1,5 @@
+{
+  "_comment": "云端 MCP 配置 — 仅包含无需 GUI 的工具",
+  "mcpServers": {
+  }
+}

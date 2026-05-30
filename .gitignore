@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+*.swp
+*.swo
+.idea/
+
+# Environment
+.env
+.env.local
+.env.cloud
+
+# Node
+node_modules/
+*.node
+
+# Claude Code sessions & logs
+.claude/sessions/
+.claude/telemetry/
+.claude/shell-snapshots/
+.claude/ide/
+.claude/plans/
+.claude/cache/
+.claude/backups/
+.claude/cc-switch/
+.claude/session-env/
+.claude/profiles/
+.claude/file-history/
+.claude/plugins/
+.claude/.last-cleanup
+.claude/history.jsonl
+
+# Temp & Test
+*.tmp
+test.txt
+新建*.txt
+
+# MCP binaries (install separately per platform)
+native-devtools-mcp*.exe

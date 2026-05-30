@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "native-devtools": {
+      "command": "D:/software/nvm/nodejs/node_modules/native-devtools-mcp/node_modules/@sh3ll3x3c/native-devtools-mcp-win32-x64/bin/native-devtools-mcp.exe",
+      "args": [],
+      "transport": "stdio"
+    }
+  }
+}

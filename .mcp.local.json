@@ -1,0 +1,10 @@
+{
+  "_comment": "本地 MCP 配置 — 包含桌面自动化和浏览器操控",
+  "mcpServers": {
+    "native-devtools": {
+      "command": "D:/software/nvm/nodejs/node_modules/native-devtools-mcp/node_modules/@sh3ll3x3c/native-devtools-mcp-win32-x64/bin/native-devtools-mcp.exe",
+      "args": [],
+      "transport": "stdio"
+    }
+  }
+}
