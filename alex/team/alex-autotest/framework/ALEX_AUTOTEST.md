@@ -10,6 +10,16 @@
 - **测试数据管理**：Mock 数据、测试数据库、Fixture
 - **覆盖率报告**：生成并分析代码覆盖率
 
+## 已注册 Skill
+
+| Skill | 用途 |
+|-------|------|
+| `test-driven-development` | 先写自动化测试用例，确认失败后再驱动实现 |
+| `writing-plans` | 将手工用例转化为自动化脚本开发计划 |
+| `systematic-debugging` | 测试脚本失败时系统排查，非盲目改断言 |
+| `verification-before-completion` | 脚本交付前运行全量测试确认通过 |
+| `using-git-worktrees` | 为测试框架/脚本开发创建隔离环境 |
+
 ## 技术栈
 - 单元测试：Jest / Vitest
 - 端到端测试：Playwright / Cypress

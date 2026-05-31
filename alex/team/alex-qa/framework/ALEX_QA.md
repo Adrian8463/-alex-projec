@@ -16,6 +16,15 @@
 - 每完成一个用例 → 记录通过/失败 + 截图/日志
 - 汇总后向 Alex 汇报测试结果
 
+## 已注册 Skill
+
+| Skill | 用途 |
+|-------|------|
+| `windows-screenshot` | Windows 桌面应用与系统截图取证的标准流程 |
+| `thinking-framework` | 桌面/系统操作前的自检清单，避免误操作 |
+| `systematic-debugging` | 缺陷复现失败时系统排查，不靠猜测 |
+| `verify` | 修复后实际运行确认 Bug 不再复现 |
+
 ## 工具链
 - CDP（Web 应用测试）
 - native-devtools（桌面应用测试、截图取证）

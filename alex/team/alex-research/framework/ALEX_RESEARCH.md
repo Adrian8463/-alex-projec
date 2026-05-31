@@ -10,11 +10,18 @@
 - **竞品分析**：调查竞品实现，提炼可借鉴模式
 - **文档生成**：API 文档、设计文档、README
 
+## 已注册 Skill
+
+| Skill | 用途 |
+|-------|------|
+| `deep-research` | 多源搜索 → 交叉验证 → 生成引用报告的研究闭环 |
+| `brainstorming` | 调研前澄清问题边界，防止方向跑偏 |
+| `writing-plans` | 将调研结论转化为可执行的方案文档 |
+
 ## 工具链
 - WebSearch / WebFetch（网络调研）
 - File 工具（读写文档）
 - Bash（数据处理）
-- deep-research Skill
 
 ## 工作流
 → [workflows/](../workflows/)（待填充）

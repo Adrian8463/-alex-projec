@@ -10,6 +10,15 @@
 - **性能排查**：CPU/内存/磁盘瓶颈定位
 - **SSH 操作**：远程服务器管理（通过 MobaXterm/Bash）
 
+## 已注册 Skill
+
+| Skill | 用途 |
+|-------|------|
+| `thinking-framework` | 运维操作前的风险评估与自检清单 |
+| `systematic-debugging` | 系统异常时先定位根因再修复，避免盲目重启 |
+| `verify` | 部署/修复后通过实际运行确认生效 |
+| `run` | 启动项目应用进行部署后验证 |
+
 ## 工具链
 - Bash（SSH、Docker、系统命令）
 - native-devtools（MobaXterm 终端截图）

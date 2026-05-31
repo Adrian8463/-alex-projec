@@ -16,6 +16,14 @@
 - 监控关键指标（CPU/内存/响应时间/错误率）
 - 输出：健康检查报告 + 异常告警
 
+## 已注册 Skill
+
+| Skill | 用途 |
+|-------|------|
+| `verify` | 部署后实际运行服务确认健康状态 |
+| `systematic-debugging` | 健康检查失败时系统排查根因 |
+| `run` | 启动目标应用进行运维验证 |
+
 ## 工具链
 - Bash（SSH、curl、Docker 命令）
 - native-devtools（界面截图验证）
